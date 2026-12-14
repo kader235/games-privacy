@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Glubble: Privacy Policy</title>
+<style>
+  :root { --sky:#E9E2FF; --ink:#22324A; --muted:#5C6F8A; --red:#6F58E0; --card:#FFFFFF; --line:#D3C9F5; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:var(--sky); color:var(--ink); min-height:100vh;
+         font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif; line-height:1.6; }
+  .wrap { max-width:720px; margin:0 auto; padding:28px 18px 56px; }
+  header { margin-bottom:22px; border-bottom:3px solid var(--red); padding-bottom:14px; }
+  header h1 { font-size:1.7rem; }
+  header p { color:var(--muted); font-size:.95rem; margin-top:2px; }
+  .lang { margin-bottom:20px; display:flex; gap:8px; }
+  .lang button { background:var(--card); color:var(--ink); border:1px solid var(--line);
+                 padding:10px 18px; min-height:44px; border-radius:6px; cursor:pointer; font-size:.95rem; }
+  .lang button.on { background:var(--red); border-color:var(--red); color:#fff; font-weight:600; }
+  section { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:18px 20px; margin-bottom:12px; }
+  h2 { font-size:1.05rem; margin-bottom:6px; }
+  p, li { font-size:.97rem; }
+  ul { padding-left:20px; margin-top:4px; }
+  a { color:#1565C0; }
+  footer { margin-top:22px; color:var(--muted); font-size:.85rem; }
+  [hidden] { display:none !important; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Glubble</h1>
+    <p id="sub-en">Privacy Policy. Last updated: December 14, 2026</p>
+    <p id="sub-fr" hidden>Politique de confidentialité. Dernière mise à jour : 14 décembre 2026</p>
+  </header>
+
+  <div class="lang">
+    <button id="btn-en" class="on" onclick="setLang('en')">English</button>
+    <button id="btn-fr" onclick="setLang('fr')">Français</button>
+  </div>
+
+  <div id="en">
+    <section>
+      <h2>Who we are</h2>
+      <p>Glubble is a mobile game published by <strong>Kader Caman (Abdelkader Caman Souleyman)</strong>, an independent developer based in N'Djamena, Chad. Contact: <a href="mailto:camankaderr@gmail.com">camankaderr@gmail.com</a>.</p>
+    </section>
+    <section>
+      <h2>In short</h2>
+      <ul>
+        <li>The game collects no personal data.</li>
+        <li>The game can be played offline. It sends no gameplay data to the developer.</li>
+        <li>No account, no registration, no sign-in.</li>
+        <li>No advertising, no analytics, no in-app purchases.</li>
+      </ul>
+    </section>
+    <section>
+      <h2>What is stored on your device</h2>
+      <p>The game stores your progress and sound setting in its local save. The developer cannot access this save. You can clear the local save in Android’s app settings. Android may restore it through a system backup if backup is enabled on your device.</p>
+    </section>
+    <section>
+      <h2>Children</h2>
+      <p>The game has no chat, account or advertising. It does not collect personal data from children.</p>
+    </section>
+    <section>
+      <h2>Changes</h2>
+      <p>If a later version adds advertising or statistics, this page will be updated before that version is released, and the date at the top will change.</p>
+    </section>
+    <section>
+      <h2>Contact</h2>
+      <p>Questions about this policy: <a href="mailto:camankaderr@gmail.com">camankaderr@gmail.com</a>.</p>
+    </section>
+  </div>
+
+  <div id="fr" hidden>
+    <section>
+      <h2>Qui sommes-nous</h2>
+      <p>Glubble est un jeu mobile publié par <strong>Kader Caman (Abdelkader Caman Souleyman)</strong>, développeur indépendant basé à N'Djamena, au Tchad. Contact : <a href="mailto:camankaderr@gmail.com">camankaderr@gmail.com</a>.</p>
+    </section>
+    <section>
+      <h2>En bref</h2>
+      <ul>
+        <li>Le jeu ne collecte aucune donnée personnelle.</li>
+        <li>Le jeu fonctionne hors ligne. Il n’envoie aucune donnée de jeu au développeur.</li>
+        <li>Pas de compte, pas d'inscription, pas de connexion.</li>
+        <li>Pas de publicité, pas de mesure d'audience, pas d'achat intégré.</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Ce qui est enregistré sur votre appareil</h2>
+      <p>Le jeu conserve votre progression et votre réglage du son dans une sauvegarde locale. Le développeur n’a pas accès à cette sauvegarde. Vous pouvez l’effacer dans les réglages de l’application sur Android. Si la sauvegarde système est activée sur votre appareil, Android peut la restaurer.</p>
+    </section>
+    <section>
+      <h2>Enfants</h2>
+      <p>Le jeu ne propose ni discussion, ni compte, ni publicité. Il ne collecte aucune donnée personnelle auprès des enfants.</p>
+    </section>
+    <section>
+      <h2>Modifications</h2>
+      <p>Si une version future ajoute de la publicité ou des statistiques, cette page sera mise à jour avant sa sortie, et la date en haut changera.</p>
+    </section>
+    <section>
+      <h2>Contact</h2>
+      <p>Questions sur cette politique : <a href="mailto:camankaderr@gmail.com">camankaderr@gmail.com</a>.</p>
+    </section>
+  </div>
+
+  <footer>Kader Caman (Abdelkader Caman Souleyman)</footer>
+</div>
+<script>
+function setLang(l) {
+  for (const k of ['en', 'fr']) {
+    document.getElementById(k).hidden = k !== l;
+    document.getElementById('sub-' + k).hidden = k !== l;
+    document.getElementById('btn-' + k).classList.toggle('on', k === l);
+  }
+  document.documentElement.lang = l;
+}
+if ((navigator.language || '').toLowerCase().startsWith('fr')) setLang('fr');
+</script>
+</body>
+</html>
